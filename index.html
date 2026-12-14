@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sultan Travel — курорты, достойные вашего времени</title>
+  <meta name="description" content="Актуальные билеты и туристические пакеты Sultan Travel. Выберите направление и узнайте подробности в WhatsApp.">
+  <meta name="theme-color" content="#07130f">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+<body data-page="home" data-doc-title="meta.home.title">
+  <div data-chrome-header></div>
+
+  <main>
+    <section class="hero">
+      <div class="hero__bg">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=2400&q=85"
+             alt="Бирюзовое море и белый песок" data-fallback fetchpriority="high">
+      </div>
+      <div class="hero__veil" aria-hidden="true"></div>
+
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow eyebrow--light anim" style="--d:.1s" data-i18n="hero.kicker">Авторские путешествия · Бишкек</p>
+          <h1 class="hero__title">
+            <span class="anim" style="--d:.2s" data-i18n="hero.title1">Курорты,</span>
+            <span class="anim" style="--d:.3s" data-i18n="hero.title2">достойные</span>
+            <span class="anim" style="--d:.4s" data-i18n="hero.title3">вашего времени</span>
+          </h1>
+          <p class="hero__sub anim" style="--d:.52s" data-i18n="hero.subtitle">Пакеты, в которых продумано всё: перелёт, отель у моря, трансфер и страховка. Вы выбираете направление — остальное берём на себя.</p>
+          <div class="hero__actions anim" style="--d:.64s">
+            <a class="btn btn-gold" href="./catalog.html">
+              <span data-i18n="hero.cta">Смотреть пакеты</span>
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="#how" data-i18n="hero.ctaSecondary">Как это работает</a>
+          </div>
+        </div>
+
+        <div class="hero-visual anim" style="--d:.55s" aria-hidden="true">
+          <div class="hero-pass"></div>
+          <a class="hero-ticket" id="home-hero-ticket" href="./catalog.html" hidden>
+            <div class="hero-ticket__head">
+              <span class="hero-ticket__kicker" data-i18n="hero.card.kicker">Пакет недели</span>
+              <span class="hero-ticket__mark">ST</span>
+            </div>
+            <div class="hero-ticket__image">
+              <img id="home-hero-image" src="" alt="" data-fallback loading="lazy">
+              <span class="hero-ticket__country" id="home-hero-country"></span>
+            </div>
+            <div class="hero-ticket__body">
+              <p class="hero-ticket__hotel" id="home-hero-hotel"></p>
+              <p class="hero-ticket__meta" id="home-hero-meta"></p>
+              <div class="hero-ticket__foot">
+                <span class="hero-ticket__price" id="home-hero-price"></span>
+              </div>
+            </div>
+          </a>
+          <div class="hero-stamp">SULTAN<br>TRAVEL</div>
+          <span class="annotation annotation--1" data-i18n="hero.annotation1">Перелёт включён</span>
+          <span class="annotation annotation--2" data-i18n="hero.annotation2">Отель 5★ у моря</span>
+          <span class="annotation annotation--3" data-i18n="hero.annotation3">Страховка в пакете</span>
+        </div>
+      </div>
+
+      <div class="container hero__search-wrap">
+        <form class="search-bar anim" style="--d:.85s" id="hero-search" action="./catalog.html" method="get">
+          <label class="search-field">
+            <span class="search-field__label" data-i18n="search.country">Страна</span>
+            <span class="select-wrap">
+              <select name="country" id="search-country">
+                <option value="" data-i18n="search.anyCountry">Любая страна</option>
+              </select>
+            </span>
+          </label>
+          <label class="search-field">
+            <span class="search-field__label" data-i18n="search.hotel">Отель</span>
+            <span class="select-wrap">
+              <select name="stars">
+                <option value="" data-i18n="search.anyHotel">Любой</option>
+                <option value="5">5 ★</option>
+                <option value="4">4 ★</option>
+                <option value="3">3 ★</option>
+                <option value="2">2 ★</option>
+                <option value="1">1 ★</option>
+              </select>
+            </span>
+          </label>
+          <button class="btn btn-gold" type="submit">
+            <span data-i18n="search.submit">Найти пакет</span>
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </form>
+      </div>
+
+      <a class="hero__scroll" href="#destinations" data-i18n="hero.scroll">Листайте</a>
+    </section>
+
+    <section class="section" id="destinations">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow" data-i18n="dest.kicker">Направления</span>
+            <h2 class="section-title" data-i18n="dest.title">География вдохновения</h2>
+          </div>
+          <div>
+            <p class="section-sub" data-i18n="dest.sub">Выберите страну, чтобы посмотреть доступные билеты и пакеты.</p>
+            <a class="section-head__link" href="./destinations.html">
+              <span data-i18n="common.viewAll">Смотреть все</span>
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="dest-grid" id="dest-grid">
+          <div class="dest-card"><div class="skel" style="position:absolute;inset:0"></div></div>
+          <div class="dest-card"><div class="skel" style="position:absolute;inset:0"></div></div>
+          <div class="dest-card"><div class="skel" style="position:absolute;inset:0"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="featured">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow eyebrow--light" data-i18n="featured.kicker">Избранное</span>
+            <h2 class="section-title" data-i18n="featured.title">Пакеты, которые выбирают</h2>
+          </div>
+          <div>
+            <p class="section-sub" data-i18n="featured.sub">Небольшая подборка из каталога: лучшее соотношение отеля, сезона и цены.</p>
+            <a class="section-head__link" href="./catalog.html">
+              <span data-i18n="featured.link">Все пакеты</span>
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="offer-grid" id="featured-grid">
+          <div class="offer-card offer-card--skeleton"><div class="skel skel--media"></div></div>
+          <div class="offer-card offer-card--skeleton"><div class="skel skel--media"></div></div>
+          <div class="offer-card offer-card--skeleton"><div class="skel skel--media"></div></div>
+          <div class="offer-card offer-card--skeleton"><div class="skel skel--media"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="why">
+      <div class="container">
+        <div class="why-layout">
+          <div class="why-intro reveal">
+            <span class="eyebrow" data-i18n="why.kicker">Привилегии</span>
+            <h2 class="section-title" data-i18n="why.title">Забота, вплетённая в путь</h2>
+            <p class="section-sub" data-i18n="why.sub">Мы продумываем детали, которые обычно замечаешь только тогда, когда их нет.</p>
+            <div class="why-sign">
+              <span class="why-sign__line"></span>
+              <span class="why-sign__text">Sultan Travel</span>
+            </div>
+          </div>
+          <div class="why-grid">
+            <article class="feature reveal">
+              <span class="feature__num">01</span>
+              <h3 data-i18n="why1.title">Всё включено</h3>
+              <p data-i18n="why1.text">Перелёт, отель, трансфер и страховка — в одной цене. Без скрытых доплат на месте.</p>
+            </article>
+            <article class="feature reveal" style="--d:.1s">
+              <span class="feature__num">02</span>
+              <h3 data-i18n="why2.title">Личная инспекция</h3>
+              <p data-i18n="why2.text">Каждый отель мы видели своими глазами: номера, пляж, кухню и сервис.</p>
+            </article>
+            <article class="feature reveal">
+              <span class="feature__num">03</span>
+              <h3 data-i18n="why3.title">Гибкие даты</h3>
+              <p data-i18n="why3.text">Несколько вылетов на выбор в каждом пакете — подстраиваем поездку под вас.</p>
+            </article>
+            <article class="feature reveal" style="--d:.1s">
+              <span class="feature__num">04</span>
+              <h3 data-i18n="why4.title">Консьерж 24/7</h3>
+              <p data-i18n="why4.text">На связи до, во время и после поездки. Один номер — и человек на месте.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--cream" id="how">
+      <div class="container">
+        <div class="how-layout">
+          <figure class="how-visual reveal">
+            <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=1400&q=80"
+                 alt="Курорт у моря" data-fallback loading="lazy">
+            <figcaption data-i18n="how.imageNote">Наш офис в Бишкеке</figcaption>
+          </figure>
+          <div class="how-content reveal">
+            <span class="eyebrow" data-i18n="how.kicker">Как это работает</span>
+            <h2 class="section-title" data-i18n="how.title">Три шага до моря</h2>
+            <p class="section-sub" data-i18n="how.sub">От идеи до брони — несколько минут. Остальное мы уже продумали.</p>
+            <div class="steps">
+              <div class="step">
+                <span class="step__num">01</span>
+                <div>
+                  <h3 data-i18n="how.step1.title">Выберите пакет</h3>
+                  <p data-i18n="how.step1.text">Страна, отель и длительность — всё в одном каталоге, с честными остатками.</p>
+                </div>
+              </div>
+              <div class="step">
+                <span class="step__num">02</span>
+                <div>
+                  <h3 data-i18n="how.step2.title">Настройте поездку</h3>
+                  <p data-i18n="how.step2.text">Даты, количество гостей, страховка и дополнительные услуги — с пересчётом итога.</p>
+                </div>
+              </div>
+              <div class="step">
+                <span class="step__num">03</span>
+                <div>
+                  <h3 data-i18n="how.step3.title">Подтвердите бронь</h3>
+                  <p data-i18n="how.step3.text">Демонстрационная оплата — и билет с номером брони сразу на экране.</p>
+                </div>
+              </div>
+            </div>
+            <p class="how-note">
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.1"/><path d="M10 9v4.5M10 6.4v.2" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+              <span data-i18n="how.note">В демо-версии оплата имитируется: реальные деньги не списываются.</span>
+            </p>
+            <a class="btn btn-outline" href="./catalog.html" style="margin-top:24px" data-i18n="cta.button">Подобрать пакет</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="cta-wrap">
+      <div class="container">
+        <section class="cta-band reveal">
+          <img src="https://images.unsplash.com/photo-1506929562872-bb421503ef21?auto=format&fit=crop&w=2000&q=80"
+               alt="Пляж с пальмами" data-fallback loading="lazy">
+          <div class="cta-band__inner">
+            <span class="eyebrow eyebrow--light" data-i18n="cta.kicker">Следующая поездка</span>
+            <h2 data-i18n="cta.title">Ваше лето начинается здесь</h2>
+            <p data-i18n="cta.sub">Оставьте заботы нам — выберите только направление.</p>
+            <a class="btn btn-gold" href="./catalog.html" data-i18n="cta.button">Подобрать пакет</a>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <div data-chrome-footer></div>
+
+  <script defer src="./assets/js/i18n.js"></script>
+  <script defer src="./assets/js/app.js"></script>
+  <script defer src="./assets/js/home.js"></script>
+</body>
+</html>

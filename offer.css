@@ -1,0 +1,122 @@
+/* Offer detail — page-specific refinements */
+
+body.modal-open { overflow: hidden; }
+
+.inclusion-details {
+  margin: 18px 0 0;
+  padding: 15px 18px;
+  border-left: 2px solid var(--gold);
+  border-radius: 0 10px 10px 0;
+  background: rgba(201, 164, 99, 0.08);
+  color: var(--text);
+  font-size: 12px;
+  line-height: 1.75;
+  white-space: pre-line;
+}
+
+.booking-contact-facts {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.booking-contact-facts > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 11px;
+}
+
+.booking-contact-facts span,
+.booking-contact-note { color: var(--muted); }
+.booking-contact-facts strong { font-weight: 600; text-align: right; }
+.booking-contact-note { margin: 10px 0 0; font-size: 9px; line-height: 1.6; text-align: center; }
+
+.offer-loading {
+  padding: 190px 24px 140px;
+  text-align: center;
+}
+.offer-loading .spinner { margin: 0 auto 18px; }
+.offer-loading .section-sub { margin: 0 auto; }
+
+.offer-error {
+  padding: 190px 24px 140px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+.offer-error h1 {
+  font-size: clamp(40px, 6vw, 64px);
+  font-weight: 300;
+}
+.offer-error p {
+  max-width: 440px;
+  font-size: 13px;
+  line-height: 1.8;
+  color: var(--muted);
+}
+.offer-error__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.offer-hero h1 { max-width: 980px; }
+.offer-hero__meta .meta-dot { background: var(--gold-light); }
+.offer-hero .eyebrow { margin-bottom: 14px; }
+#offer-hero-bg { transition: opacity 0.6s; }
+
+.offer-facts { margin-top: 0; }
+.offer-section--note { padding-bottom: 0; }
+
+.booking-panel .chip--soft {
+  font-size: 7px;
+  padding: 5px 8px;
+  letter-spacing: 0.08em;
+}
+.booking-panel__body > .booking-row:last-of-type { margin-bottom: 0; }
+.booking-summary { padding-top: 2px; }
+.booking-panel .btn svg { width: 16px; }
+.booking-panel .btn-block { border-radius: 10px; }
+
+.checkout-secure {
+  text-align: center;
+  font-size: 8.5px;
+  color: var(--muted);
+  margin-top: 10px;
+}
+#payment-form .checkout-secure { margin-top: 6px; }
+
+.date-pill { cursor: pointer; background: transparent; }
+
+@media (max-width: 760px) {
+  .offer-loading, .offer-error { padding-top: 140px; }
+  .offer-facts { margin-top: 0; }
+  .offer-section--note { padding-bottom: 0; }
+  .booking-panel__head { padding: 20px 20px 16px; }
+  .booking-panel__body { padding: 18px 20px 22px; }
+  .booking-total { margin-inline: -20px; padding-inline: 20px; }
+}
+
+
+.offer-video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.offer-video-grid video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 12px;
+  background: #141414;
+}
+@media (max-width: 760px) {
+  .offer-video-grid { grid-template-columns: 1fr; }
+}

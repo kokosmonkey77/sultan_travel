@@ -1,0 +1,874 @@
+{
+  "countries": [
+    {
+      "code": "TR",
+      "name_ru": "Турция",
+      "name_en": "Türkiye",
+      "name_ky": "Түркия",
+      "tagline_ru": "Анталья · Бодрум · Белек",
+      "tagline_en": "Antalya · Bodrum · Belek",
+      "tagline_ky": "Анталья · Бодрум · Белек",
+      "description_ru": "Бирюзовое море, сосновые бухты и отели, где всё продумано до мелочей.",
+      "description_en": "Turquoise sea, pine-fringed bays and hotels where every detail is considered.",
+      "description_ky": "Көгүлтүр деңиз, карагайлуу булуңдар жана ар бир деталга көңүл бурулган мейманканалар.",
+      "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=1600&q=80",
+      "sort": 1
+    },
+    {
+      "code": "EG",
+      "name_ru": "Египет",
+      "name_en": "Egypt",
+      "name_ky": "Египет",
+      "tagline_ru": "Шарм-эль-Шейх · Хургада",
+      "tagline_en": "Sharm El-Sheikh · Hurghada",
+      "tagline_ky": "Шарм-эль-Шейх · Хургада",
+      "description_ru": "Древние чудеса и Красное море — для тех, кому мало просто пляжа.",
+      "description_en": "Ancient wonders and the Red Sea — for those who want more than a beach.",
+      "description_ky": "Байыркы кереметтер жана Кызыл деңиз — жөн гана пляждан көбүрөөк каалагандар үчүн.",
+      "image": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1600&q=80",
+      "sort": 2
+    },
+    {
+      "code": "AE",
+      "name_ru": "ОАЭ",
+      "name_en": "UAE",
+      "name_ky": "БАЭ",
+      "tagline_ru": "Дубай · Абу-Даби",
+      "tagline_en": "Dubai · Abu Dhabi",
+      "tagline_ky": "Дубай · Абу-Даби",
+      "description_ru": "Современная роскошь, пустынные дюны и закаты над Аравийским заливом.",
+      "description_en": "Contemporary luxury, desert dunes and sunsets over the Arabian Gulf.",
+      "description_ky": "Заманбап люкс, чөл дөбөлөрү жана Араб булуңунун үстүндөгү күн батышы.",
+      "image": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1600&q=80",
+      "sort": 3
+    },
+    {
+      "code": "TH",
+      "name_ru": "Таиланд",
+      "name_en": "Thailand",
+      "name_ky": "Таиланд",
+      "tagline_ru": "Пхукет · Самуи",
+      "tagline_en": "Phuket · Koh Samui",
+      "tagline_ky": "Пхукет · Самуи",
+      "description_ru": "Изумрудные лагуны, храмы и кухня, ради которой возвращаются.",
+      "description_en": "Emerald lagoons, temples and a cuisine worth returning for.",
+      "description_ky": "Зумрат лагуналар, храмдар жана кайра кайтууга татыктуу ашкана.",
+      "image": "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=1600&q=80",
+      "sort": 4
+    },
+    {
+      "code": "MV",
+      "name_ru": "Мальдивы",
+      "name_en": "Maldives",
+      "name_ky": "Мальдив аралдары",
+      "tagline_ru": "Мале · Баа",
+      "tagline_en": "Malé · Baa",
+      "tagline_ky": "Мале · Баа",
+      "description_ru": "Виллы над водой, белый песок и абсолютная тишина.",
+      "description_en": "Overwater villas, white sand and absolute stillness.",
+      "description_ky": "Суу үстүндөгү виллалар, ак кум жана толук тынчтык.",
+      "image": "https://images.unsplash.com/photo-1512100356356-de1b84283e18?auto=format&fit=crop&w=1600&q=80",
+      "sort": 5
+    },
+    {
+      "code": "MY",
+      "name_ru": "Малайзия",
+      "name_en": "Malaysia",
+      "name_ky": "Малайзия",
+      "tagline_ru": "Лангкави · Пенанг",
+      "tagline_en": "Langkawi · Penang",
+      "tagline_ky": "Лангкави · Пенанг",
+      "description_ru": "Тропические острова, джунгли и колониальная архитектура.",
+      "description_en": "Tropical islands, rainforests and colonial architecture.",
+      "description_ky": "Тропикалык аралдар, джунгли жана колониялык архитектура.",
+      "image": "https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=1600&q=80",
+      "sort": 6
+    }
+  ],
+  "offers": [
+    {
+      "id": 1,
+      "country_code": "TR",
+      "country_ru": "Турция",
+      "country_en": "Türkiye",
+      "country_ky": "Түркия",
+      "country_image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=1600&q=80",
+      "hotel": "Rixos Premium Belek",
+      "stars": 5,
+      "days": 7,
+      "price": 1290,
+      "total": 24,
+      "sold": 11,
+      "held": 2,
+      "available": 11,
+      "featured": 1,
+      "image": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1600&q=80",
+      "description_ru": "Песчаный пляж, сосновый парк и сервис all inclusive на берегу Средиземного моря. Идеален для семей с детьми.",
+      "description_en": "A sandy beach, pine park and all-inclusive service on the Mediterranean. Made for families.",
+      "description_ky": "Кумдуу пляж, карагай паркы жана Жер Ортолук деңиздин жээгинде all inclusive сервис. Үй-бүлөлөр үчүн эң ыңгайлуу.",
+      "inclusions": [
+        "flight",
+        "hotel",
+        "transfer",
+        "all_inclusive",
+        "wi_fi",
+        "baggage",
+        "kids_club",
+        "spa"
+      ],
+      "included_details_ru": "",
+      "included_details_en": "",
+      "included_details_ky": "",
+      "privileges_ru": "Ранний заезд по запросу\nДетский клуб и аквапарк\nДва ресторана à la carte\nСПА-зона 1 500 м²",
+      "privileges_en": "Early check-in on request\nKids club and waterpark\nTwo à la carte restaurants\n1,500 m² spa",
+      "privileges_ky": "Суроо боюнча эрте кирүү\nБалдар клубу жана аквапарк\nЭки à la carte ресторан\n1 500 м² СПА аймагы",
+      "insurance_price": 45,
+      "extras": [
+        {
+          "key": "spa_program",
+          "price": 90
+        },
+        {
+          "key": "diving",
+          "price": 120
+        },
+        {
+          "key": "excursion",
+          "price": 75
+        },
+        {
+          "key": "extra_baggage",
+          "price": 55
+        },
+        {
+          "key": "late_checkout",
+          "price": 40
+        },
+        {
+          "key": "private_transfer",
+          "price": 130
+        }
+      ],
+      "departures": [
+        "2027-01-04",
+        "2027-01-18",
+        "2027-02-01"
+      ],
+      "videos": [],
+      "status": "active"
+    },
+    {
+      "id": 2,
+      "country_code": "TR",
+      "country_ru": "Турция",
+      "country_en": "Türkiye",
+      "country_ky": "Түркия",
+      "country_image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=1600&q=80",
+      "hotel": "Mandarin Oriental Bodrum",
+      "stars": 5,
+      "days": 5,
+      "price": 1650,
+      "total": 14,
+      "sold": 6,
+      "held": 0,
+      "available": 8,
+      "featured": 0,
+      "image": "https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1600&q=80",
+      "description_ru": "Частная бухта на Эгейском море, минималистичный люкс и абсолютная тишина. Для двоих.",
+      "description_en": "A private Aegean bay, minimalist luxury and absolute quiet. For two.",
+      "description_ky": "Эгей деңизиндеги жеке булуң, минималисттик люкс жана толук тынчтык. Экиөө үчүн.",
+      "inclusions": [
+        "flight",
+        "hotel",
+        "transfer",
+        "breakfast",
+        "dinner",
+        "wi_fi",
+        "baggage",
+        "spa"
+      ],
+      "included_details_ru": "",
+      "included_details_en": "",
+      "included_details_ky": "",
+      "privileges_ru": "Частный пляж\nЗавтрак на террасе\nТрансфер на Mercedes\nСкидка 15% на СПА",
+      "privileges_en": "Private beach\nBreakfast on the terrace\nMercedes transfer\n15% off the spa",
+      "privileges_ky": "Жеке пляж\nТеррасада эртең мененки тамак\nMercedes трансфери\nСПАга 15% арзандатуу",
+      "insurance_price": 55,
+      "extras": [
+        {
+          "key": "spa_program",
+          "price": 110
+        },
+        {
+          "key": "excursion",
+          "price": 85
+        },
+        {
+          "key": "late_checkout",
+          "price": 60
+        },
+        {
+          "key": "private_transfer",
+          "price": 150
+        }
+      ],
+      "departures": [
+        "2027-01-01",
+        "2027-01-15",
+        "2027-01-29"
+      ],
+      "videos": [],
+      "status": "active"
+    },
+    {
+      "id": 3,
+      "country_code": "TR",
+      "country_ru": "Турция",
+      "country_en": "Türkiye",
+      "country_ky": "Түркия",
+      "country_image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=1600&q=80",
+      "hotel": "Nirvana Cosmopolitan",
+      "stars": 5,
+      "days": 9,
+      "price": 1480,
+      "total": 30,
+      "sold": 21,
+      "held": 3,
+      "available": 6,
+      "featured": 1,
+      "image": "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=1600&q=80",
+      "description_ru": "Большой курорт в сердце Антальи: аквапарк, детский клуб и девять дней полного отдыха.",
+      "description_en": "A grand resort in the heart of Antalya: waterpark, kids club and nine days of pure rest.",
+      "description_ky": "Антальянын жүрөгүндөгү чоң курорт: аквапарк, балдар клубу жана тогуз күндүк толук эс алуу.",
+      "inclusions": [
+        "flight",
+        "hotel",
+        "transfer",
+        "all_inclusive",
+        "wi_fi",
+        "baggage",
+        "kids_club"
+      ],
+      "included_details_ru": "",
+      "included_details_en": "",
+      "included_details_ky": "",
+      "privileges_ru": "Океанариум на территории\n5 бассейнов\nНочной клуб\nБесплатный шаттл в центр",
+      "privileges_en": "On-site aquarium\n5 swimming pools\nNight club\nFree shuttle downtown",
+      "privileges_ky": "Аймактагы океанариум\n5 бассейн\nТүнкү клуб\nБорборго акысыз шаттл",
+      "insurance_price": 45,
+      "extras": [
+        {
+          "key": "spa_program",
+          "price": 80
+        },
+        {
+          "key": "diving",
+          "price": 100
+        },
+        {
+          "key": "excursion",
+          "price": 65
+        },
+        {
+          "key": "extra_baggage",
+          "price": 50
+        },
+        {
+          "key": "private_transfer",
+          "price": 120
+        }
+      ],
+      "departures": [
+        "2026-12-30",
+        "2027-01-13",
+        "2027-01-27",
+        "2027-02-10"
+      ],
+      "videos": [],
+      "status": "active"
+    },
+    {
+      "id": 4,
+      "country_code": "EG",
+      "country_ru": "Египет",
+      "country_en": "Egypt",
+      "country_ky": "Египет",
+      "country_image": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1600&q=80",
+      "hotel": "Rixos Seagate Sharm",
+      "stars": 5,
+      "days": 7,
+      "price": 1050,
+      "total": 26,
+      "sold": 12,
+      "held": 1,
+      "available": 13,
+      "featured": 1,
+      "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1600&q=80",
+      "description_ru": "Коралловые рифы Красного моря, лагуна 700 метров и all inclusive для всей семьи.",
+      "description_en": "Red Sea coral reefs, a 700-metre lagoon and all inclusive for the whole family.",
+      "description_ky": "Кызыл деңиздин маржан рифтери, 700 метрлик лагуна жана бүт үй-бүлө үчүн all inclusive.",
+      "inclusions": [
+        "flight",
+        "hotel",
+        "transfer",
+        "all_inclusive",
+        "wi_fi",
+        "baggage",
+        "kids_club"
+      ],
+      "included_details_ru": "",
+      "included_details_en": "",
+      "included_details_ky": "",
+      "privileges_ru": "Лагуна с пологим входом\nДайвинг-центр\nКатание на банане\nРусскоязычный персонал",
+      "privileges_en": "Calm lagoon entrance\nDive centre\nBanana boat rides\nRussian-speaking staff",
+      "privileges_ky": "Акырын кирүүчү лагуна\nДайвинг борбору\nБананга түшүү\nОрус тилдүү кызматкерлер",
+      "insurance_price": 40,
+      "extras": [
+        {
+          "key": "spa_program",
+          "price": 70
+        },
+        {
+          "key": "diving",
+          "price": 90
+        },
+        {
+          "key": "excursion",
+          "price": 60
+        },
+        {
+          "key": "extra_baggage",
+          "price": 45
+        },
+        {
+          "key": "private_transfer",
+          "price": 100
+        }
+      ],
+      "departures": [
+        "2027-01-03",
+        "2027-01-17",
+        "2027-01-31"
+      ],
+      "videos": [],
+      "status": "active"
+    },
+    {
+      "id": 5,
+      "country_code": "EG",
+      "country_ru": "Египет",
+      "country_en": "Egypt",
+      "country_ky": "Египет",
+      "country_image": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1600&q=80",
+      "hotel": "Steigenberger Al Dau",
+      "stars": 5,
+      "days": 7,
+      "price": 980,
+      "total": 22,
+      "sold": 9,
+      "held": 0,
+      "available": 13,
+      "featured": 0,
+      "image": "https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=1600&q=80",
+      "description_ru": "Тихий пляж за пределами Хургады, школа дайвинга и неспешные вечера у моря.",
+      "description_en": "A quiet beach outside Hurghada, a dive school and slow evenings by the sea.",
+      "description_ky": "Хургаданын сыртындагы тынч пляж, дайвинг мектеби жана деңиз жээгиндеги бейпил кечтер.",
+      "inclusions": [
+        "flight",
+        "hotel",
+        "transfer",
+        "breakfast",
+        "dinner",
+        "wi_fi"
+      ],
+      "included_details_ru": "",
+      "included_details_en": "",
+      "included_details_ky": "",
+      "privileges_ru": "Пляж 400 метров\nСПА и хаммам\nБесплатный ранний заезд\nДетская программа",
+      "privileges_en": "400-metre beach\nSpa and hammam\nFree early check-in\nKids programme",
+      "privileges_ky": "400 метрлик пляж\nСПА жана хамам\nАкысыз эрте кирүү\nБалдар программасы",
+      "insurance_price": 40,
+      "extras": [
+        {
+          "key": "spa_program",
+          "price": 65
+        },
+        {
+          "key": "diving",
+          "price": 85
+        },
+        {
+          "key": "excursion",
+          "price": 55
+        },
+        {
+          "key": "extra_baggage",
+          "price": 45
+        }
+      ],
+      "departures": [
+        "2027-01-02",
+        "2027-01-16",
+        "2027-01-30"
+      ],
+      "videos": [],
+      "status": "active"
+    },
+    {
+      "id": 6,
+      "country_code": "AE",
+      "country_ru": "ОАЭ",
+      "country_en": "UAE",
+      "country_ky": "БАЭ",
+      "country_image": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1600&q=80",
+      "hotel": "Atlantis The Palm",
+      "stars": 5,
+      "days": 5,
+      "price": 1890,
+      "total": 18,
+      "sold": 8,
+      "held": 0,
+      "available": 10,
+      "featured": 1,
+      "image": "https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&w=1600&q=80",
+      "description_ru": "Легендарный курорт на Пальме: аквапарк, аквариум и панорама Дубая из каждого окна.",
+      "description_en": "The legendary Palm resort: waterpark, aquarium and Dubai panoramas from every window.",
+      "description_ky": "Пальмадагы легендарлуу курорт: аквапарк, аквариум жана ар бир терезеден Дубайдын панорамасы.",
+      "inclusions": [
+        "flight",
+        "hotel",
+        "transfer",
+        "breakfast",
+        "wi_fi",
+        "kids_club"
+      ],
+      "included_details_ru": "",
+      "included_details_en": "",
+      "included_details_ky": "",
+      "privileges_ru": "Доступ в аквапарк Aquaventure\nСкидка 20% в СПА\nПоздний выезд по запросу\nПриветственный напиток",
+      "privileges_en": "Aquaventure waterpark access\n20% off the spa\nLate checkout on request\nWelcome drink",
+      "privileges_ky": "Aquaventure аквапаркына кирүү\nСПАга 20% арзандатуу\nСуроо боюнча кеч чыгуу\nКош келдиңиз ичимдиги",
+      "insurance_price": 60,
+      "extras": [
+        {
+          "key": "spa_program",
+          "price": 140
+        },
+        {
+          "key": "excursion",
+          "price": 95
+        },
+        {
+          "key": "extra_baggage",
+          "price": 70
+        },
+        {
+          "key": "late_checkout",
+          "price": 80
+        },
+        {
+          "key": "private_transfer",
+          "price": 160
+        }
+      ],
+      "departures": [
+        "2027-01-07",
+        "2027-01-21",
+        "2027-02-04"
+      ],
+      "videos": [],
+      "status": "active"
+    },
+    {
+      "id": 7,
+      "country_code": "AE",
+      "country_ru": "ОАЭ",
+      "country_en": "UAE",
+      "country_ky": "БАЭ",
+      "country_image": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1600&q=80",
+      "hotel": "Emirates Palace Mandarin",
+      "stars": 5,
+      "days": 4,
+      "price": 1740,
+      "total": 12,
+      "sold": 3,
+      "held": 0,
+      "available": 9,
+      "featured": 0,
+      "image": "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1600&q=80",
+      "description_ru": "Золотой дворец Абу-Даби — восточная роскошь, частный пляж и безупречный сервис.",
+      "description_en": "Abu Dhabi’s golden palace — oriental luxury, a private beach and flawless service.",
+      "description_ky": "Абу-Дабинин алтын сарайы — чыгыш люксү, жеке пляж жана кемчиликсиз тейлөө.",
+      "inclusions": [
+        "flight",
+        "hotel",
+        "transfer",
+        "breakfast",
+        "wi_fi"
+      ],
+      "included_details_ru": "",
+      "included_details_en": "",
+      "included_details_ky": "",
+      "privileges_ru": "Частный пляж 1,3 км\nЭкскурсия по дворцу\nЗавтрак-буфет\nКонсьерж 24/7",
+      "privileges_en": "1.3 km private beach\nPalace tour\nBreakfast buffet\n24/7 concierge",
+      "privileges_ky": "1,3 км жеке пляж\nСарай боюнча экскурсия\nЭртең мененки буфет\n24/7 консьерж",
+      "insurance_price": 60,
+      "extras": [
+        {
+          "key": "spa_program",
+          "price": 150
+        },
+        {
+          "key": "excursion",
+          "price": 110
+        },
+        {
+          "key": "extra_baggage",
+          "price": 70
+        },
+        {
+          "key": "late_checkout",
+          "price": 90
+        },
+        {
+          "key": "private_transfer",
+          "price": 180
+        }
+      ],
+      "departures": [
+        "2027-01-11",
+        "2027-01-25",
+        "2027-02-08"
+      ],
+      "videos": [],
+      "status": "active"
+    },
+    {
+      "id": 8,
+      "country_code": "TH",
+      "country_ru": "Таиланд",
+      "country_en": "Thailand",
+      "country_ky": "Таиланд",
+      "country_image": "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=1600&q=80",
+      "hotel": "Rosewood Phuket",
+      "stars": 5,
+      "days": 10,
+      "price": 1720,
+      "total": 20,
+      "sold": 7,
+      "held": 0,
+      "available": 13,
+      "featured": 0,
+      "image": "https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&w=1600&q=80",
+      "description_ru": "Люкс между джунглями и морем в скрытой бухте Пхукета. Десять дней без спешки.",
+      "description_en": "Luxury between jungle and sea in a hidden Phuket bay. Ten unhurried days.",
+      "description_ky": "Пхукеттин жашыруун булуңунда джунгли менен деңиздин ортосунда люкс. Ашпай турган он күн.",
+      "inclusions": [
+        "flight",
+        "hotel",
+        "transfer",
+        "breakfast",
+        "dinner",
+        "wi_fi",
+        "baggage",
+        "spa"
+      ],
+      "included_details_ru": "",
+      "included_details_en": "",
+      "included_details_ky": "",
+      "privileges_ru": "Приватный пляж\nЙога у моря\nУжин на закате\nТайский массаж в подарок",
+      "privileges_en": "Private beach\nSeaside yoga\nSunset dinner\nComplimentary Thai massage",
+      "privileges_ky": "Жеке пляж\nДеңиз жээгинде йога\nКүн батышында кечки тамак\nТай массажы белекке",
+      "insurance_price": 50,
+      "extras": [
+        {
+          "key": "spa_program",
+          "price": 100
+        },
+        {
+          "key": "diving",
+          "price": 110
+        },
+        {
+          "key": "excursion",
+          "price": 80
+        },
+        {
+          "key": "extra_baggage",
+          "price": 60
+        },
+        {
+          "key": "private_transfer",
+          "price": 120
+        }
+      ],
+      "departures": [
+        "2027-01-05",
+        "2027-01-19",
+        "2027-02-02"
+      ],
+      "videos": [],
+      "status": "active"
+    },
+    {
+      "id": 9,
+      "country_code": "TH",
+      "country_ru": "Таиланд",
+      "country_en": "Thailand",
+      "country_ky": "Таиланд",
+      "country_image": "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=1600&q=80",
+      "hotel": "Four Seasons Koh Samui",
+      "stars": 5,
+      "days": 8,
+      "price": 2150,
+      "total": 10,
+      "sold": 4,
+      "held": 0,
+      "available": 6,
+      "featured": 0,
+      "image": "https://images.unsplash.com/photo-1584132967334-10e028bd69f7?auto=format&fit=crop&w=1600&q=80",
+      "description_ru": "Виллы среди пальм на частном пляже Самуи. Тихое море, тёплый песок и вид на залив.",
+      "description_en": "Villas among palms on a private Samui beach. Calm sea, warm sand and bay views.",
+      "description_ky": "Самуинин жеке пляжында пальмалардын арасындагы виллалар. Тынч деңиз, жылуу кум жана булуңдун көрүнүшү.",
+      "inclusions": [
+        "flight",
+        "hotel",
+        "transfer",
+        "breakfast",
+        "dinner",
+        "wi_fi",
+        "baggage",
+        "spa"
+      ],
+      "included_details_ru": "",
+      "included_details_en": "",
+      "included_details_ky": "",
+      "privileges_ru": "Частный пляж\nВилла с бассейном\nЗавтрак в виллу\nТрансфер на катере",
+      "privileges_en": "Private beach\nPool villa\nBreakfast in villa\nBoat transfer",
+      "privileges_ky": "Жеке пляж\nБассейндик вилла\nВиллада эртең мененки тамак\nКатер трансфери",
+      "insurance_price": 50,
+      "extras": [
+        {
+          "key": "spa_program",
+          "price": 120
+        },
+        {
+          "key": "diving",
+          "price": 120
+        },
+        {
+          "key": "excursion",
+          "price": 90
+        },
+        {
+          "key": "late_checkout",
+          "price": 70
+        },
+        {
+          "key": "private_transfer",
+          "price": 140
+        }
+      ],
+      "departures": [
+        "2027-01-09",
+        "2027-01-23",
+        "2027-02-06"
+      ],
+      "videos": [],
+      "status": "active"
+    },
+    {
+      "id": 10,
+      "country_code": "MV",
+      "country_ru": "Мальдивы",
+      "country_en": "Maldives",
+      "country_ky": "Мальдив аралдары",
+      "country_image": "https://images.unsplash.com/photo-1512100356356-de1b84283e18?auto=format&fit=crop&w=1600&q=80",
+      "hotel": "Soneva Fushi",
+      "stars": 5,
+      "days": 7,
+      "price": 3450,
+      "total": 8,
+      "sold": 2,
+      "held": 0,
+      "available": 6,
+      "featured": 1,
+      "image": "https://images.unsplash.com/photo-1506929562872-bb421503ef21?auto=format&fit=crop&w=1600&q=80",
+      "description_ru": "Виллы без стен, кино под открытым небом и полное уединение на атолле Баа.",
+      "description_en": "Open-air villas, cinema under the stars and complete seclusion on Baa Atoll.",
+      "description_ky": "Дубалсыз виллалар, ачык асмандагы кино жана Баа атоллунда толук обочолонуу.",
+      "inclusions": [
+        "flight",
+        "hotel",
+        "transfer",
+        "breakfast",
+        "dinner",
+        "wi_fi",
+        "baggage",
+        "spa"
+      ],
+      "included_details_ru": "",
+      "included_details_en": "",
+      "included_details_ky": "",
+      "privileges_ru": "Вилла над водой\nСнорклинг с биологом\nКино на пляже\nУжин на песке",
+      "privileges_en": "Overwater villa\nSnorkelling with a biologist\nBeach cinema\nDinner on the sand",
+      "privileges_ky": "Суу үстүндөгү вилла\nБиолог менен снорклинг\nПляжда кино\nКумда кечки тамак",
+      "insurance_price": 70,
+      "extras": [
+        {
+          "key": "spa_program",
+          "price": 180
+        },
+        {
+          "key": "diving",
+          "price": 160
+        },
+        {
+          "key": "excursion",
+          "price": 140
+        },
+        {
+          "key": "late_checkout",
+          "price": 120
+        },
+        {
+          "key": "private_transfer",
+          "price": 220
+        }
+      ],
+      "departures": [
+        "2027-01-10",
+        "2027-01-24",
+        "2027-02-07"
+      ],
+      "videos": [],
+      "status": "active"
+    },
+    {
+      "id": 11,
+      "country_code": "MV",
+      "country_ru": "Мальдивы",
+      "country_en": "Maldives",
+      "country_ky": "Мальдив аралдары",
+      "country_image": "https://images.unsplash.com/photo-1512100356356-de1b84283e18?auto=format&fit=crop&w=1600&q=80",
+      "hotel": "Amilla Fushi",
+      "stars": 5,
+      "days": 6,
+      "price": 2980,
+      "total": 6,
+      "sold": 6,
+      "held": 0,
+      "available": 0,
+      "featured": 0,
+      "image": "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?auto=format&fit=crop&w=1600&q=80",
+      "description_ru": "Семейный атолл: виллы над водой, коралловые сады и лучший снорклинг Мальдив.",
+      "description_en": "A family atoll: overwater villas, coral gardens and the Maldives’ best snorkelling.",
+      "description_ky": "Үй-бүлөлүк атолл: суу үстүндөгү виллалар, маржан бактары жана Мальдивдин эң мыкты снорклиңи.",
+      "inclusions": [
+        "flight",
+        "hotel",
+        "transfer",
+        "breakfast",
+        "dinner",
+        "wi_fi",
+        "baggage"
+      ],
+      "included_details_ru": "",
+      "included_details_en": "",
+      "included_details_ky": "",
+      "privileges_ru": "Вилла над водой\nДетский клуб\nСнорклинг-сет в подарок\nЗавтрак на террасе",
+      "privileges_en": "Overwater villa\nKids club\nComplimentary snorkel set\nTerrace breakfast",
+      "privileges_ky": "Суу үстүндөгү вилла\nБалдар клубу\nСнорклинг топтому белекке\nТеррасада эртең мененки тамак",
+      "insurance_price": 70,
+      "extras": [
+        {
+          "key": "spa_program",
+          "price": 160
+        },
+        {
+          "key": "diving",
+          "price": 150
+        },
+        {
+          "key": "excursion",
+          "price": 130
+        },
+        {
+          "key": "late_checkout",
+          "price": 110
+        }
+      ],
+      "departures": [
+        "2027-01-06",
+        "2027-01-20",
+        "2027-02-03"
+      ],
+      "videos": [],
+      "status": "active"
+    },
+    {
+      "id": 12,
+      "country_code": "MY",
+      "country_ru": "Малайзия",
+      "country_en": "Malaysia",
+      "country_ky": "Малайзия",
+      "country_image": "https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=1600&q=80",
+      "hotel": "The Datai Langkawi",
+      "stars": 5,
+      "days": 9,
+      "price": 1560,
+      "total": 16,
+      "sold": 5,
+      "held": 0,
+      "available": 11,
+      "featured": 0,
+      "image": "https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=1600&q=80",
+      "description_ru": "Тихий курорт на стыке древних джунглей и Андаманского моря. Для тех, кто ценит природу.",
+      "description_en": "A quiet resort where ancient rainforest meets the Andaman Sea. For nature lovers.",
+      "description_ky": "Байыркы джунгли менен Андаман деңизинин кесилишиндеги тынч курорт. Жаратылышты баалагандар үчүн.",
+      "inclusions": [
+        "flight",
+        "hotel",
+        "transfer",
+        "breakfast",
+        "wi_fi"
+      ],
+      "included_details_ru": "",
+      "included_details_en": "",
+      "included_details_ky": "",
+      "privileges_ru": "Вид на джунгли\nПриродные экскурсии\nБассейн среди деревьев\nЗавтрак у моря",
+      "privileges_en": "Rainforest view\nNature excursions\nPool among the trees\nBreakfast by the sea",
+      "privileges_ky": "Джунгли көрүнүшү\nЖаратылыш экскурсиялары\nДарактардын арасындагы бассейн\nДеңиз жээгинде эртең мененки тамак",
+      "insurance_price": 50,
+      "extras": [
+        {
+          "key": "spa_program",
+          "price": 90
+        },
+        {
+          "key": "diving",
+          "price": 95
+        },
+        {
+          "key": "excursion",
+          "price": 70
+        },
+        {
+          "key": "extra_baggage",
+          "price": 55
+        },
+        {
+          "key": "private_transfer",
+          "price": 110
+        }
+      ],
+      "departures": [
+        "2027-01-12",
+        "2027-01-26",
+        "2027-02-09"
+      ],
+      "videos": [],
+      "status": "active"
+    }
+  ]
+}

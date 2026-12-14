@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог пакетов — Sultan Travel</title>
+  <meta name="description" content="Пакеты с перелётом, отелем у моря, трансфером и страховкой. Цены за человека.">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/css/styles.css">
+  <link rel="stylesheet" href="./assets/css/catalog.css">
+</head>
+<body data-page="catalog" data-doc-title="meta.catalog.title">
+  <div data-chrome-header></div>
+
+  <main class="catalog-page">
+    <section class="page-hero catalog-hero">
+      <img
+        class="page-hero__bg"
+        src="https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=2000&q=80"
+        alt=""
+        aria-hidden="true"
+        fetchpriority="high">
+      <div class="container page-hero__inner">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="./index.html" data-i18n="common.breadcrumbHome">Главная</a>
+          <span class="sep" aria-hidden="true">/</span>
+          <span data-i18n="common.breadcrumbCatalog">Каталог</span>
+        </nav>
+        <span class="eyebrow" data-i18n="catalog.kicker">Каталог</span>
+        <h1 data-i18n="catalog.title">Найдите свой курорт</h1>
+        <p class="page-hero__sub" data-i18n="catalog.sub">Пакеты с перелётом, отелем у моря и трансфером. Цены указаны за человека.</p>
+      </div>
+    </section>
+
+    <div class="container catalog-shell">
+      <div class="catalog-layout">
+        <aside class="catalog-sidebar" data-filter-panel data-i18n-aria="catalog.filters" aria-label="Фильтры">
+          <div class="catalog-filtercard">
+            <div class="catalog-filtercard__head">
+              <div>
+                <span class="eyebrow eyebrow--bare catalog-filtercard__eyebrow" data-i18n="catalog.kicker">Каталог</span>
+                <h2 class="catalog-filtercard__title" data-i18n="catalog.filterTitle">Подобрать пакет</h2>
+              </div>
+              <button class="catalog-filtercard__close" type="button" data-close-filters aria-label="Закрыть" data-i18n-aria="nav.close">
+                <span aria-hidden="true">×</span>
+              </button>
+            </div>
+
+            <form class="catalog-filters" data-filters novalidate>
+              <div class="catalog-group">
+                <h3 class="catalog-group__title" data-i18n="catalog.country">Страна</h3>
+                <div class="catalog-country-list" data-country-filters>
+                  <p class="catalog-group__loading" data-i18n="common.loading">Загрузка…</p>
+                </div>
+              </div>
+
+              <div class="catalog-group">
+                <h3 class="catalog-group__title" id="catalogStarsLabel" data-i18n="catalog.stars">Отель</h3>
+                <div class="catalog-seg" role="radiogroup" aria-labelledby="catalogStarsLabel">
+<label class="catalog-seg__item">
+                    <input type="radio" name="stars" value="" checked>
+                    <span data-i18n="catalog.anyStars">Любой отель</span>
+                  </label>
+<label class="catalog-seg__item">
+                    <input type="radio" name="stars" value="5">
+                    <span data-i18n="catalog.stars5">5 звёзд</span>
+                  </label>
+<label class="catalog-seg__item">
+                    <input type="radio" name="stars" value="4">
+                    <span data-i18n="catalog.stars4">4 звезды</span>
+                  </label>
+<label class="catalog-seg__item"><input type="radio" name="stars" value="3"><span data-i18n="catalog.stars3">3 звезды</span></label>
+<label class="catalog-seg__item"><input type="radio" name="stars" value="2"><span data-i18n="catalog.stars2">2 звезды</span></label>
+<label class="catalog-seg__item"><input type="radio" name="stars" value="1"><span data-i18n="catalog.stars1">1 звезда</span></label>
+</div>
+              </div>
+
+              <button class="catalog-reset" type="button" data-reset-filters>
+                <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4.6 7.3A6.2 6.2 0 1 1 4 12" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><path d="M3.6 3.8v3.9h3.9" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span data-i18n="catalog.reset">Сбросить фильтры</span>
+              </button>
+            </form>
+
+            <div class="catalog-filtercard__actions">
+              <button class="btn btn-gold btn-block" type="button" data-apply-filters>
+                <span data-i18n="catalog.showResults">Показать результаты</span>
+              </button>
+            </div>
+          </div>
+        </aside>
+
+        <div class="catalog-main">
+          <div class="catalog-mobilebar">
+            <button class="catalog-filter-btn" type="button" data-open-filters>
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 5.5h14M5.5 10h9M8 14.5h4" stroke="currentColor" stroke-width="1.25" stroke-linecap="round"/><circle cx="7" cy="5.5" r="1.5" fill="currentColor"/><circle cx="12" cy="10" r="1.5" fill="currentColor"/><circle cx="9.5" cy="14.5" r="1.5" fill="currentColor"/></svg>
+              <span data-i18n="catalog.filters">Фильтры</span>
+              <span class="catalog-filter-btn__badge" data-filter-badge hidden>0</span>
+            </button>
+            <span class="catalog-mobilebar__count" data-results-count>…</span>
+          </div>
+
+          <div class="catalog-toolbar">
+            <p class="catalog-toolbar__count" data-results-count aria-live="polite">Загрузка…</p>
+            <label class="catalog-sort" for="catalogSort">
+              <span class="catalog-sort__label" data-i18n="catalog.sortLabel">Сортировать</span>
+              <span class="catalog-sort__field">
+                <select id="catalogSort" data-sort>
+                  <option value="" data-i18n="catalog.sortDefault">Рекомендуемые</option>
+                  <option value="price_asc" data-i18n="catalog.sortPriceAsc">Сначала дешевле</option>
+                  <option value="price_desc" data-i18n="catalog.sortPriceDesc">Сначала дороже</option>
+                  <option value="new" data-i18n="catalog.sortNew">Новинки</option>
+                </select>
+              </span>
+            </label>
+          </div>
+
+          <div class="catalog-results offer-grid" data-results aria-busy="true"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="catalog-overlay" data-filter-overlay hidden></div>
+  </main>
+
+  <div data-chrome-footer></div>
+
+  <script src="./assets/js/i18n.js" defer></script>
+  <script src="./assets/js/app.js" defer></script>
+  <script src="./assets/js/catalog.js" defer></script>
+</body>
+</html>
